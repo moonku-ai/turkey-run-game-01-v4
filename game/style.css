@@ -1,0 +1,22 @@
+/* Turkey Trot 4 — autumn farmyard page chrome (game UI lives on the canvas). */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #241708;
+  color: #F2D8A7;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+#wrap { max-width: 1000px; margin: 0 auto; padding: 18px 14px 28px; text-align: center; }
+h1 { margin: 0 0 6px; font-size: 30px; color: #FFD23F; letter-spacing: 0.5px; }
+#tag { margin: 0 0 14px; font-size: 15px; color: #FFF3C4; }
+#game {
+  width: 960px; max-width: 100%; height: auto;
+  display: block; margin: 0 auto;
+  border: 4px solid #6E4A28; border-radius: 8px;
+  background: #B4762F;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.55);
+}
+#help { font-size: 13px; color: #E8CFA0; font-family: system-ui, sans-serif; }
+#credit { font-size: 12px; color: #B99B6B; font-family: system-ui, sans-serif; }
+#credit a { color: #FFD23F; }
+code { background: rgba(255,255,255,0.1); padding: 1px 5px; border-radius: 4px; }
